@@ -1,0 +1,32 @@
+{
+  "name": "mcp-knowledge-base",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "mcp-kb": "./dist/cli.cjs"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "serve": "node dist/server.cjs",
+    "index": "node dist/cli.cjs index",
+    "stats": "node dist/cli.cjs stats"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "better-sqlite3": "^11.9.1",
+    "commander": "^13.1.0",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0",
+    "openai": "^4.91.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.14.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

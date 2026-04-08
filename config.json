@@ -1,0 +1,8 @@
+{
+  "knowledgeDir": "./knowledge",
+  "embeddingModel": "text-embedding-3-small",
+  "chunkSize": 500,
+  "chunkOverlap": 50,
+  "topN": 5,
+  "openaiApiKey": "$OPENAI_API_KEY"
+}
